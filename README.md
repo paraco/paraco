@@ -13,14 +13,18 @@ C · C++ · Python · Zephyr RTOS · FreeRTOS · Qt · CMake · west · Git
 
 #### [The Zephyr Project](https://zephyrproject.org/)
 
-In review:
+<!-- ZEPHYR-PRS:START -->
 
-- [soc: raspberrypi: rp2350: SMP on both Cortex-M33 cores](https://github.com/zephyrproject-rtos/zephyr/pull/126688)
-- [drivers: flash: rpi_pico: allow SMP on the RP2350 by parking the other core](https://github.com/zephyrproject-rtos/zephyr/pull/126748)
+In review (5):
+
 - [drivers: sdhc: add Rockchip RK3568 DesignWare MSHC driver](https://github.com/zephyrproject-rtos/zephyr/pull/126824)
 - [boards: radxa: add Radxa ZERO 3E (RK3566)](https://github.com/zephyrproject-rtos/zephyr/pull/126799)
+- [drivers: flash: rpi_pico: allow SMP on the RP2350 by parking the other core](https://github.com/zephyrproject-rtos/zephyr/pull/126748)
+- [soc: raspberrypi: rp2350: SMP on both Cortex-M33 cores](https://github.com/zephyrproject-rtos/zephyr/pull/126688)
 - [tests: kernel: context: release irq_lock() after the idle tests](https://github.com/zephyrproject-rtos/zephyr/pull/126686)
-- [All my Zephyr pull requests](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+author%3Aparaco)
+
+- [All my Zephyr pull requests](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr%20author%3Aparaco)
+<!-- ZEPHYR-PRS:END -->
 
 ### 🎨 Projects
 
