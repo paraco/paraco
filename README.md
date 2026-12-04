@@ -15,11 +15,10 @@ C · C++ · Python · Zephyr RTOS · FreeRTOS · Qt · CMake · west · Git
 
 <!-- ZEPHYR-PRS:START -->
 
-In review (5):
+In review (4):
 
 - [drivers: sdhc: add Rockchip RK3568 DesignWare MSHC driver](https://github.com/zephyrproject-rtos/zephyr/pull/126824)
 - [boards: radxa: add Radxa ZERO 3E (RK3566)](https://github.com/zephyrproject-rtos/zephyr/pull/126799)
-- [drivers: flash: rpi_pico: allow SMP on the RP2350 by parking the other core](https://github.com/zephyrproject-rtos/zephyr/pull/126748)
 - [soc: raspberrypi: rp2350: SMP on both Cortex-M33 cores](https://github.com/zephyrproject-rtos/zephyr/pull/126688)
 - [tests: kernel: context: release irq_lock() after the idle tests](https://github.com/zephyrproject-rtos/zephyr/pull/126686)
 
